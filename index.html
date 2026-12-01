@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinWise — Project Workflow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">F</span><span>Finwise</span></a>
+      <div class="side-label">WORKSPACE</div>
+      <a class="nav-item active" href="#overview"><span>◈</span> Overview</a>
+      <a class="nav-item" href="#workflow"><span>☷</span> Development plan</a>
+      <a class="nav-item" href="#journey"><span>⌁</span> User journey</a>
+      <a class="nav-item" href="#stack"><span>▦</span> Tech stack</a>
+      <div class="sidebar-bottom">
+        <div class="mini-card">
+          <div class="mini-icon">✦</div>
+          <strong>Build it step by step</strong>
+          <p>Keep your scope focused and ship a working version first.</p>
+        </div>
+        <div class="profile"><div class="avatar">U</div><div><strong>My workspace</strong><small>Personal project</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb">Projects <span>/</span> <strong>FinWise</strong></div>
+        <div class="top-actions"><span class="status-dot"></span><span>Project blueprint</span><button class="print-btn" onclick="window.print()">Export / Print</button></div>
+      </header>
+
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> FULL-STACK PROJECT BLUEPRINT</div>
+          <h1>Make your money<br><em>make sense.</em></h1>
+          <p class="hero-desc">FinWise is a personal finance dashboard that helps students and young professionals track spending, plan budgets, and build better money habits.</p>
+          <div class="hero-tags"><span>Personal Finance</span><span>Dashboard</span><span>Full-stack</span></div>
+          <a class="primary-link" href="#workflow">Explore development plan <span>↗</span></a>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-top"><span>MONTHLY OVERVIEW</span><span class="period">This month⌄</span></div>
+          <div class="balance-label">Total balance</div>
+          <div class="balance">₹24,850<span class="trend">↗ 8.4%</span></div>
+          <div class="chart">
+            <div class="chart-bars"><i style="height:34%"></i><i style="height:48%"></i><i style="height:41%"></i><i style="height:65%"></i><i style="height:54%"></i><i style="height:78%"></i><i style="height:91%"></i><i style="height:70%"></i><i style="height:83%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:95%"></i></div>
+            <div class="chart-months"><span>JAN</span><span>APR</span><span>JUL</span><span>OCT</span><span>DEC</span></div>
+          </div>
+          <div class="visual-bottom"><div><small>Income</small><strong>₹32,000</strong></div><div><small>Expenses</small><strong>₹7,150</strong></div><div class="budget-pill">Within budget</div></div>
+        </div>
+        <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card"><span class="stat-icon purple">◎</span><div><small>PROJECT TYPE</small><strong>Full-stack web app</strong></div></article>
+        <article class="stat-card"><span class="stat-icon green">⌘</span><div><small>CORE FOCUS</small><strong>Finance + analytics</strong></div></article>
+        <article class="stat-card"><span class="stat-icon orange">◷</span><div><small>BUILD APPROACH</small><strong>MVP → improvements</strong></div></article>
+        <article class="stat-card"><span class="stat-icon blue">⌁</span><div><small>PORTFOLIO VALUE</small><strong>CRUD + charts + APIs</strong></div></article>
+      </section>
+
+      <section class="section-block" id="workflow">
+        <div class="section-heading"><div><div class="eyebrow">YOUR BUILD ROADMAP</div><h2>Development workflow</h2><p>Complete each phase in order. Tick off tasks as you finish them.</p></div><div class="progress-summary"><strong id="progress-number">0%</strong><span>overall progress</span></div></div>
+        <div class="progress-track"><div id="progress-fill"></div></div>
+        <div class="workflow-layout">
+          <div class="phase-list" id="phase-list">
+            <article class="phase-card open">
+              <button class="phase-head"><span class="phase-number">01</span><span class="phase-title-wrap"><strong>Plan the product</strong><small>Define the problem, audience and MVP</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Define target users: students and young professionals</label>
+                <label><input type="checkbox"> List the core problem and project goals</label>
+                <label><input type="checkbox"> Finalize MVP features and avoid feature creep</label>
+                <label><input type="checkbox"> Sketch the main pages and navigation</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">02</span><span class="phase-title-wrap"><strong>Set up development</strong><small>Prepare tools and project structure</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Install Node.js LTS, Python and VS Code</label>
+                <label><input type="checkbox"> Create React app using Vite</label>
+                <label><input type="checkbox"> Create a Python virtual environment and Flask app</label>
+                <label><input type="checkbox"> Initialize Git and create a GitHub repository</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">03</span><span class="phase-title-wrap"><strong>Design the interface</strong><small>Create a clear, responsive finance dashboard</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Choose colors, typography and reusable components</label>
+                <label><input type="checkbox"> Design dashboard with balance and summary cards</label>
+                <label><input type="checkbox"> Design transactions, budgets and reports screens</label>
+                <label><input type="checkbox"> Plan mobile and desktop layouts</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">04</span><span class="phase-title-wrap"><strong>Build the frontend</strong><small>Turn the designs into working screens</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Build shared navbar, sidebar and page layout</label>
+                <label><input type="checkbox"> Create dashboard summary cards</label>
+                <label><input type="checkbox"> Build add / edit transaction form</label>
+                <label><input type="checkbox"> Add transaction list, search and filters</label>
+                <label><input type="checkbox"> Add charts and responsive styling</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">05</span><span class="phase-title-wrap"><strong>Create backend and database</strong><small>Store users, transactions and budgets</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Set up Flask REST API and CORS</label>
+                <label><input type="checkbox"> Connect SQLite using SQLAlchemy</label>
+                <label><input type="checkbox"> Create user and transaction models</label>
+                <label><input type="checkbox"> Create category and budget models</label>
+                <label><input type="checkbox"> Add validation and useful error responses</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">06</span><span class="phase-title-wrap"><strong>Connect the application</strong><small>Make the UI communicate with the API</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Connect React to Flask API endpoints</label>
+                <label><input type="checkbox"> Load and display real transaction data</label>
+                <label><input type="checkbox"> Make create, update and delete actions work</label>
+                <label><input type="checkbox"> Calculate balances and summaries from stored data</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">07</span><span class="phase-title-wrap"><strong>Add finance features</strong><small>Build the useful product logic</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Create monthly category budgets</label>
+                <label><input type="checkbox"> Show budget usage and spending alerts</label>
+                <label><input type="checkbox"> Add date range and category filters</label>
+                <label><input type="checkbox"> Generate monthly spending reports</label>
+                <label><input type="checkbox"> Add CSV export for transaction records</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">08</span><span class="phase-title-wrap"><strong>Test and polish</strong><small>Improve reliability, accessibility and security</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Test forms, calculations and edge cases</label>
+                <label><input type="checkbox"> Validate inputs and protect user data</label>
+                <label><input type="checkbox"> Test responsive layouts and loading states</label>
+                <label><input type="checkbox"> Fix bugs and add a clear empty state</label>
+              </div>
+            </article>
+            <article class="phase-card">
+              <button class="phase-head"><span class="phase-number">09</span><span class="phase-title-wrap"><strong>Deploy and publish</strong><small>Prepare a portfolio-ready release</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button>
+              <div class="phase-body">
+                <label><input type="checkbox"> Prepare production environment variables</label>
+                <label><input type="checkbox"> Deploy frontend and backend</label>
+                <label><input type="checkbox"> Write README with setup and feature details</label>
+                <label><input type="checkbox"> Add screenshots and publish on GitHub</label>
+              </div>
+            </article>
+          </div>
+          <aside class="workflow-aside">
+            <div class="aside-card">
+              <div class="aside-icon">✦</div><h3>Build the MVP first</h3>
+              <p>Start with transactions, categories, and a monthly summary. Add advanced features only after the basics work reliably.</p>
+            </div>
+            <div class="aside-card checklist-card">
+              <h3>Core MVP checklist</h3>
+              <ul><li><span>✓</span> Add income and expenses</li><li><span>✓</span> View transaction history</li><li><span>✓</span> See monthly totals</li><li><span>✓</span> Set a category budget</li><li><span>✓</span> View spending chart</li></ul>
+            </div>
+            <button class="reset-btn" id="reset-progress">↺ Reset checklist</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-block two-column" id="journey">
+        <div class="content-panel">
+          <div class="eyebrow">PRODUCT EXPERIENCE</div><h2>Typical user journey</h2>
+          <p class="section-intro">A simple path from recording a purchase to understanding spending habits.</p>
+          <div class="journey-list">
+            <div class="journey-step"><span>01</span><div><strong>Create an account</strong><small>Sign up and set basic preferences.</small></div></div>
+            <div class="journey-step"><span>02</span><div><strong>Open the dashboard</strong><small>See balance, income, expenses and budget status.</small></div></div>
+            <div class="journey-step"><span>03</span><div><strong>Record a transaction</strong><small>Add an amount, date, category and short note.</small></div></div>
+            <div class="journey-step"><span>04</span><div><strong>Review spending</strong><small>Filter transactions and inspect category charts.</small></div></div>
+            <div class="journey-step"><span>05</span><div><strong>Plan next month</strong><small>Adjust budgets using the monthly report.</small></div></div>
+          </div>
+        </div>
+        <div class="content-panel feature-panel">
+          <div class="eyebrow">FEATURE SET</div><h2>What you will build</h2>
+          <div class="feature-grid">
+            <div class="feature"><span>◫</span><strong>Dashboard</strong><small>Financial overview and charts</small></div>
+            <div class="feature"><span>↕</span><strong>Transactions</strong><small>Income and expense records</small></div>
+            <div class="feature"><span>◎</span><strong>Budgets</strong><small>Category spending limits</small></div>
+            <div class="feature"><span>▤</span><strong>Reports</strong><small>Monthly trends and exports</small></div>
+            <div class="feature"><span>♙</span><strong>Accounts</strong><small>Sign-in and user settings</small></div>
+            <div class="feature"><span>♧</span><strong>Categories</strong><small>Organize money activity</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="stack">
+        <div class="section-heading"><div><div class="eyebrow">RECOMMENDED TOOLS</div><h2>Technology stack</h2><p>Use familiar, practical tools that demonstrate full-stack development skills.</p></div></div>
+        <div class="stack-grid">
+          <div class="stack-card"><div class="stack-logo react">⚛</div><div><strong>React + Vite</strong><small>Frontend and fast development setup</small></div><span>FRONTEND</span></div>
+          <div class="stack-card"><div class="stack-logo css">✳</div><div><strong>CSS</strong><small>Responsive layout and visual styling</small></div><span>STYLING</span></div>
+          <div class="stack-card"><div class="stack-logo python">Py</div><div><strong>Python + Flask</strong><small>Backend REST API</small></div><span>BACKEND</span></div>
+          <div class="stack-card"><div class="stack-logo db">▤</div><div><strong>SQLite + SQLAlchemy</strong><small>Relational data storage and models</small></div><span>DATABASE</span></div>
+          <div class="stack-card"><div class="stack-logo chart">▥</div><div><strong>Chart.js</strong><small>Spending visualizations</small></div><span>CHARTS</span></div>
+          <div class="stack-card"><div class="stack-logo git">⌘</div><div><strong>Git + GitHub</strong><small>Version control and portfolio hosting</small></div><span>TOOLS</span></div>
+        </div>
+        <div class="note"><span>ⓘ</span><p><strong>Important:</strong> FinWise is an educational tracking tool, not a banking application. Do not connect real bank accounts or store card numbers, passwords, or sensitive financial credentials in the project.</p></div>
+      </section>
+      <footer><a class="brand footer-brand" href="#"><span class="brand-mark">F</span><span>Finwise</span></a><span>Project blueprint · Plan clearly. Build steadily.</span><span>© 2026</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
